@@ -26,7 +26,7 @@ const WORKS: Work[] = [
     id: 1,
     category: "animation",
     title: "ぎゅっとして忘れて！",
-    image: "/images/若人映画祭/sano.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/sano.png`,
     synopsis: "",
     genre: "実写＋アニメーション",
     className: "ゼミ展",
