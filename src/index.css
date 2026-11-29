@@ -205,7 +205,10 @@
   align-items: center;
   color: white;
   background-color: var(--orange);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.12) 1px,
+    transparent 1px
+  );
   background-size: 18px 18px;
   overflow: hidden;
 }
@@ -485,7 +488,11 @@
   left: -5px;
   right: -5px;
   top: -25px;
-  background: repeating-linear-gradient(120deg, var(--navy) 0 25px, var(--cream) 25px 48px);
+  background: repeating-linear-gradient(
+    120deg,
+    var(--navy) 0 25px,
+    var(--cream) 25px 48px
+  );
   border: 5px solid var(--cream);
 }
 
@@ -878,7 +885,10 @@
   position: relative;
   color: white;
   background-color: var(--navy);
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  );
   background-size: 20px 20px;
 }
 
@@ -1196,7 +1206,10 @@
   width: 2px;
   height: 58px;
   top: 32px;
-  background: repeating-linear-gradient(var(--orange) 0 4px, transparent 4px 8px);
+  background: repeating-linear-gradient(
+    var(--orange) 0 4px,
+    transparent 4px 8px
+  );
 }
 
 .timeline-row h3 {
@@ -1216,7 +1229,11 @@
   right: 0;
   bottom: 0;
   width: 18px;
-  background: repeating-linear-gradient(to bottom, var(--cream) 0 13px, transparent 13px 27px);
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--cream) 0 13px,
+    transparent 13px 27px
+  );
 }
 
 .temporary-note {
@@ -2118,4 +2135,13 @@ footer nav a {
     opacity: 1;
     transform: none;
   }
+}
+
+.hero-girl {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
 }
