@@ -399,7 +399,7 @@ export default function App() {
 
         <div className="hero-visual">
           <img
-            src="/images/若人映画祭/posu.png"
+            src={`${import.meta.env.BASE_URL}images/若人映画祭/posu.png`}
             alt="映像祭のメインビジュアル"
             className="hero-girl"
           />
