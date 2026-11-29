@@ -4,13 +4,10 @@ type Work = {
   id: number;
   category: "live" | "animation";
   title: string;
-  reading: string;
   image?: string;
   synopsis: string;
-  year: string;
   genre: string;
-  members: string;
-  director: string;
+  className: string;
   duration: string;
   accent: string;
 };
@@ -19,116 +16,150 @@ const EVENT = {
   title: "年末決算！映像作品大放出祭",
   date: "2026.12.13",
   day: "SUN",
-  time: "13:00—18:00（予定）",
+  time: "13:00—15:00",
   venue: "道の駅 マチテラス日進 多目的室",
-  address: "〒470-0121 愛知県日進市本郷町前田33番地",
+  address: "〒470-0121 愛知県日進市本郷町前田",
 };
 
 const WORKS: Work[] = [
   {
     id: 1,
-    category: "live",
-    title: "午前0時のレンズ",
-    reading: "GOZEN REIJI NO LENS",
-    image:
-      "https://images.unsplash.com/photo-1768142673697-83bd7610a20f?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "終電後の街を撮り続ける大学生が、ファインダー越しに見つけた「昨日の自分」。一晩だけの不思議な出会いを描く青春短編。",
-    year: "2026",
-    genre: "ドラマ",
-    members: "映像制作ゼミ チームA",
-    director: "山田 はる",
-    duration: "18分",
+    category: "animation",
+    title: "ぎゅっとして忘れて！",
+    image: "/images/若人映画祭/sano.png",
+    synopsis: "",
+    genre: "実写＋アニメーション",
+    className: "ゼミ展",
+    duration: "2分3秒",
     accent: "#f85b22",
   },
+
   {
     id: 2,
-    category: "live",
-    title: "遠まわりの帰り道",
-    reading: "TOOMAWARI NO KAERIMICHI",
-    image:
-      "https://images.unsplash.com/photo-1752749099657-89a2a39b33d0?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "いつもの道を外れた二人が、知らなかった町と互いの本音に出会う。冬の夕暮れを舞台にしたロードムービー。",
-    year: "2026",
-    genre: "青春／ロードムービー",
-    members: "佐藤ゼミ 3年有志",
-    director: "近藤 湊",
-    duration: "24分",
+    category: "animation",
+    title: "RUSTY&NOISY",
+    image: "/images/若人映画祭/yosi.png",
+    synopsis: "",
+    genre: "アニメーション",
+    className: "映像メディア演習(CG・アニメーション）",
+    duration: "1分58秒",
     accent: "#123052",
   },
   {
     id: 3,
-    category: "live",
-    title: "RECの外側",
-    reading: "OUTSIDE THE REC",
-    image:
-      "https://images.unsplash.com/photo-1632187981988-40f3cbaeef5e?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "卒業制作の現場で回り始めた、もうひとつのカメラ。つくる人たちの葛藤と笑顔を追ったドキュメンタリー。",
-    year: "2026",
-    genre: "ドキュメンタリー",
-    members: "ドキュメンタリー演習",
-    director: "伊藤 凪",
-    duration: "16分",
+    category: "animation",
+    title: "A Friend at Night",
+    image: "/images/若人映画祭/suzuki.png",
+    synopsis: "",
+    genre: "手描きアニメーション",
+    className: "映像メディア演習",
+    duration: "3分21秒",
     accent: "#f2b52b",
   },
   {
     id: 4,
     category: "animation",
-    title: "星くずスープ",
-    reading: "STARDUST SOUP",
-    image:
-      "https://images.unsplash.com/photo-1683178617585-0cbdca3dd54b?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "眠れない夜、台所の小さな鍋から宇宙があふれ出す。手描きとストップモーションで紡ぐ、あたたかな物語。",
-    year: "2026",
-    genre: "2D／ストップモーション",
-    members: "アニメーションゼミ",
-    director: "森 すみれ",
-    duration: "8分",
+    title: "ぽんこつ日和",
+    image: "/images/若人映画祭/wada.png",
+    synopsis: "",
+    genre: "3DCGアニメーション",
+    className: "ゼミ展作品",
+    duration: "2分21秒",
     accent: "#9557ad",
   },
   {
     id: 5,
     category: "animation",
-    title: "ボタンの惑星",
-    reading: "PLANET OF BUTTONS",
-    image:
-      "https://images.unsplash.com/photo-1672445419625-e9ff1e389605?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "なくしたボタンを追いかけて、服の裏側にある惑星へ。身近な素材が動き出すカラフルな冒険譚。",
-    year: "2025",
-    genre: "ストップモーション",
-    members: "田中・高橋・水野",
-    director: "田中 まどか",
-    duration: "6分",
+    title: "crop",
+    image: "/images/若人映画祭/wada.png",
+    synopsis: "",
+    genre: "実写＋アニメーション",
+    className: "インスタレーション領域「VMIC展」",
+    duration: "1分15秒",
     accent: "#1a8e89",
   },
   {
     id: 6,
     category: "animation",
-    title: "走れ、青い影",
-    reading: "RUN, BLUE SHADOW",
-    image:
-      "https://images.unsplash.com/photo-1725457878663-59059c121a2a?auto=format&fit=crop&w=1200&q=85",
-    synopsis:
-      "自分から逃げ続ける「影」が、街の色を取り戻すまで。実験的な映像と音で描くモーション・グラフィックス。",
-    year: "2026",
-    genre: "モーション・グラフィックス",
-    members: "映像表現演習 B班",
-    director: "林 青葉",
-    duration: "5分",
+    title: "さる",
+    image: "/images/若人映画祭/nonaka.png",
+    synopsis: "",
+    genre: "実写＋アニメーション",
+    className: "映像メディア基礎演習A",
+    duration: "2分1秒",
     accent: "#347cbd",
+  },
+  {
+    id: 7,
+    category: "animation",
+    title: "The Promise",
+    image: "/images/若人映画祭/kitamura.png",
+    synopsis: "",
+    genre: "VR作品のステージ紹介PV",
+    className: "ゼミ展作品",
+    duration: "1分34秒",
+    accent: "",
+  },
+  {
+    id: 8,
+    category: "live",
+    title: "Tournesol",
+    image: "/images/若人映画祭/yama.png",
+    synopsis: "",
+    genre: "SNS連動型連続ドラマ",
+    className: "映画領域",
+    duration: "6分24秒",
+    accent: "",
+  },
+  {
+    id: 10,
+    category: "live",
+    title: "Not Here",
+    image: "/images/若人映画祭/takagi.png",
+    synopsis: "",
+    genre: "MV",
+    className: "ゼミ展作品",
+    duration: "4分6秒",
+    accent: "",
+  },
+  {
+    id: 11,
+    category: "live",
+    title: "現代型機密裁判",
+    image: "/images/若人映画祭/imai.png",
+    synopsis: "",
+    genre: "舞台作品",
+    className: "ゼミ展作品",
+    duration: "18分（演出挨拶込み）",
+    accent: "",
+  },
+  {
+    id: 12,
+    category: "live",
+    title: "むぎわら",
+    image: "/images/若人映画祭/ban.png",
+    synopsis: "",
+    genre: "映画",
+    className: "映像メディア演習(映画・ビデオ)",
+    duration: "9分39秒",
+    accent: "",
   },
 ];
 
 const PROGRAM = [
   { time: "12:30", title: "開場", note: "受付開始・自由席" },
   { time: "13:00", title: "オープニング", note: "ごあいさつ／本日の見どころ" },
-  { time: "13:15", title: "実写映画セレクション", note: "短編映画・ドキュメンタリー上映" },
+  {
+    time: "13:15",
+    title: "実写映画セレクション",
+    note: "短編映画・ドキュメンタリー上映",
+  },
   { time: "14:35", title: "休憩", note: "15 min." },
-  { time: "14:50", title: "アニメーションセレクション", note: "2D・3D・ストップモーション上映" },
+  {
+    time: "14:50",
+    title: "アニメーションセレクション",
+    note: "2D・3D・ストップモーション上映",
+  },
   { time: "16:00", title: "学生監督トーク", note: "制作秘話とQ&A" },
   { time: "17:15", title: "クロージング上映", note: "選抜作品＋エンディング" },
   { time: "18:00", title: "終了予定", note: "ご来場ありがとうございました" },
@@ -220,7 +251,13 @@ function SectionTitle({
   );
 }
 
-function Reveal({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+function Reveal({
+  children,
+  className = "",
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const node = ref.current;
@@ -256,7 +293,6 @@ function WorkCard({ work, onClick }: { work: Work; onClick: () => void }) {
         <div className="work-play">PLAY</div>
       </div>
       <div className="work-content">
-        <p className="work-reading">{work.reading}</p>
         <h3>{work.title}</h3>
         <div className="work-meta">
           <span>{work.genre}</span>
@@ -288,7 +324,9 @@ export default function App() {
   }, [selected, menuOpen]);
 
   const filteredWorks =
-    category === "all" ? WORKS : WORKS.filter((work) => work.category === category);
+    category === "all"
+      ? WORKS
+      : WORKS.filter((work) => work.category === category);
 
   return (
     <main>
@@ -314,13 +352,23 @@ export default function App() {
         </button>
       </header>
 
-      <div className={`mobile-nav ${menuOpen ? "open" : ""}`} aria-hidden={!menuOpen}>
-        <button onClick={() => setMenuOpen(false)} aria-label="メニューを閉じる">
+      <div
+        className={`mobile-nav ${menuOpen ? "open" : ""}`}
+        aria-hidden={!menuOpen}
+      >
+        <button
+          onClick={() => setMenuOpen(false)}
+          aria-label="メニューを閉じる"
+        >
           <Icon name="close" size={28} />
         </button>
         <p>YEAR-END FILM FESTIVAL</p>
         {NAV.map((item, index) => (
-          <a href={`#${item.toLowerCase()}`} key={item} onClick={() => setMenuOpen(false)}>
+          <a
+            href={`#${item.toLowerCase()}`}
+            key={item}
+            onClick={() => setMenuOpen(false)}
+          >
             <small>0{index + 1}</small> {item}
           </a>
         ))}
@@ -349,37 +397,12 @@ export default function App() {
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="映写機とフィルムを組み合わせたイベントビジュアル">
-          <div className="burst burst-one" />
-          <div className="burst burst-two" />
-          <div className="film-loop">
-            <span />
-            <span />
-            <span />
-            <span />
-            <span />
-          </div>
-          <div className="projector">
-            <div className="reel reel-one">
-              <i />
-              <i />
-              <i />
-            </div>
-            <div className="reel reel-two">
-              <i />
-              <i />
-              <i />
-            </div>
-            <div className="projector-body">
-              <span className="lens" />
-              <Icon name="camera" size={60} />
-            </div>
-            <div className="projector-leg" />
-          </div>
-          <div className="clapper">
-            <span>TAKE 2026</span>
-            <strong>ROLL THE YEAR!</strong>
-          </div>
+        <div className="hero-visual">
+          <img
+            src="/images/若人映画祭/posu.png"
+            alt="映像祭のメインビジュアル"
+            className="hero-girl"
+          />
         </div>
 
         <div className="hero-info">
@@ -406,7 +429,10 @@ export default function App() {
       </section>
 
       <div className="ticker" aria-hidden="true">
-        <div>FILM! ANIMATION! DOCUMENTARY! &nbsp; FILM! ANIMATION! DOCUMENTARY! &nbsp;</div>
+        <div>
+          FILM! ANIMATION! DOCUMENTARY! &nbsp; FILM! ANIMATION! DOCUMENTARY!
+          &nbsp;
+        </div>
       </div>
 
       <section className="about section" id="about">
@@ -476,10 +502,16 @@ export default function App() {
         </div>
         <div className="works-grid">
           {filteredWorks.map((work) => (
-            <WorkCard key={work.id} work={work} onClick={() => setSelected(work)} />
+            <WorkCard
+              key={work.id}
+              work={work}
+              onClick={() => setSelected(work)}
+            />
           ))}
         </div>
-        <p className="works-note">※ 掲載中の作品情報・画像は仮のものです。随時更新します。</p>
+        <p className="works-note">
+          ※ 掲載中の作品情報・画像は仮のものです。随時更新します。
+        </p>
       </section>
 
       <section className="program section" id="program">
@@ -508,7 +540,9 @@ export default function App() {
             {PROGRAM.map((item, index) => (
               <div className="timeline-row" key={`${item.time}-${item.title}`}>
                 <time>{item.time}</time>
-                <span className="timeline-dot">{String(index + 1).padStart(2, "0")}</span>
+                <span className="timeline-dot">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.note}</p>
@@ -553,10 +587,7 @@ export default function App() {
               </div>
             </dl>
             <div className="venue-photo">
-              <div>
-                <Icon name="camera" size={32} />
-                <span>会場写真を掲載予定</span>
-              </div>
+              <img src="/images/若人映画祭/line.jpg" alt="イベント会場の写真" />
             </div>
           </Reveal>
           <Reveal className="map-panel">
@@ -578,14 +609,18 @@ export default function App() {
                 <Icon name="train" />
                 <div>
                   <strong>公共交通機関</strong>
-                  <p>名鉄豊田線「日進駅」より市内巡回バス「くるりんばす」をご利用ください。</p>
+                  <p>
+                    名鉄豊田線「日進駅」より市内巡回バス「くるりんばす」をご利用ください。
+                  </p>
                 </div>
               </div>
               <div>
                 <Icon name="car" />
                 <div>
                   <strong>お車でお越しの方</strong>
-                  <p>施設駐車場をご利用いただけます。混雑時は公共交通機関をご利用ください。</p>
+                  <p>
+                    施設駐車場をご利用いただけます。混雑時は公共交通機関をご利用ください。
+                  </p>
                 </div>
               </div>
             </div>
@@ -614,14 +649,27 @@ export default function App() {
             </div>
             <div className="contact-info">
               <p>お問い合わせ先は現在準備中です。</p>
-              <a href="mailto:filmfestival@example.com">filmfestival@example.com</a>
+              <a href="mailto:filmfestival@example.com">
+                filmfestival@example.com
+              </a>
               <small>※ 上記アドレスは仮のものです</small>
             </div>
             <div className="socials">
-              <a href="#contact" aria-label="Instagram">
+              <a
+                href="https://www.instagram.com/eigasai_machiterasu/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
                 IG <span>Instagram</span>
               </a>
-              <a href="#contact" aria-label="X">
+
+              <a
+                href="https://x.com/9tinvw"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+              >
                 X <span>Official X</span>
               </a>
             </div>
@@ -660,7 +708,11 @@ export default function App() {
       </footer>
 
       {selected && (
-        <div className="modal-backdrop" role="presentation" onMouseDown={() => setSelected(null)}>
+        <div
+          className="modal-backdrop"
+          role="presentation"
+          onMouseDown={() => setSelected(null)}
+        >
           <article
             className="work-modal"
             role="dialog"
@@ -677,36 +729,35 @@ export default function App() {
             </button>
             <div className="modal-image">
               {selected.image ? (
-                <img src={selected.image} alt={`${selected.title} 仮作品スチル`} />
+                <img
+                  src={selected.image}
+                  alt={`${selected.title} 仮作品スチル`}
+                />
               ) : (
                 <div className="image-empty">NO IMAGE</div>
               )}
-              <span>{selected.category === "live" ? "LIVE ACTION" : "ANIMATION"}</span>
+              <span>
+                {selected.category === "live" ? "LIVE ACTION" : "ANIMATION"}
+              </span>
             </div>
+
             <div className="modal-copy">
-              <p className="work-reading">{selected.reading}</p>
               <h2 id="modal-title">{selected.title}</h2>
+
               <p className="modal-synopsis">{selected.synopsis}</p>
+
               <dl>
                 <div>
-                  <dt>制作年度</dt>
-                  <dd>{selected.year}</dd>
-                </div>
-                <div>
-                  <dt>ジャンル</dt>
+                  <dt>作品形態</dt>
                   <dd>{selected.genre}</dd>
                 </div>
                 <div>
-                  <dt>上映時間</dt>
+                  <dt>作品尺</dt>
                   <dd>{selected.duration}</dd>
                 </div>
                 <div>
-                  <dt>監督</dt>
-                  <dd>{selected.director}</dd>
-                </div>
-                <div>
-                  <dt>制作メンバー</dt>
-                  <dd>{selected.members}</dd>
+                  <dt>授業名・課題のテーマ</dt>
+                  <dd>{selected.className}</dd>
                 </div>
               </dl>
             </div>
