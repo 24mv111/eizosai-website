@@ -38,7 +38,7 @@ const WORKS: Work[] = [
     id: 2,
     category: "animation",
     title: "RUSTY&NOISY",
-    image: "/images/若人映画祭/yosi.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/yosi.png`,
     synopsis: "",
     genre: "アニメーション",
     className: "映像メディア演習(CG・アニメーション）",
@@ -49,7 +49,7 @@ const WORKS: Work[] = [
     id: 3,
     category: "animation",
     title: "A Friend at Night",
-    image: "/images/若人映画祭/suzuki.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/suzuki.png`,
     synopsis: "",
     genre: "手描きアニメーション",
     className: "映像メディア演習",
@@ -60,7 +60,7 @@ const WORKS: Work[] = [
     id: 4,
     category: "animation",
     title: "ぽんこつ日和",
-    image: "/images/若人映画祭/wada.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/wada.png`,
     synopsis: "",
     genre: "3DCGアニメーション",
     className: "ゼミ展作品",
@@ -71,7 +71,7 @@ const WORKS: Work[] = [
     id: 5,
     category: "animation",
     title: "crop",
-    image: "/images/若人映画祭/wada.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/wada.png`,
     synopsis: "",
     genre: "実写＋アニメーション",
     className: "インスタレーション領域「VMIC展」",
@@ -82,7 +82,7 @@ const WORKS: Work[] = [
     id: 6,
     category: "animation",
     title: "さる",
-    image: "/images/若人映画祭/nonaka.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/nonaka.png`,
     synopsis: "",
     genre: "実写＋アニメーション",
     className: "映像メディア基礎演習A",
@@ -93,7 +93,7 @@ const WORKS: Work[] = [
     id: 7,
     category: "animation",
     title: "The Promise",
-    image: "/images/若人映画祭/kitamura.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/kitamura.png`,
     synopsis: "",
     genre: "VR作品のステージ紹介PV",
     className: "ゼミ展作品",
@@ -104,7 +104,7 @@ const WORKS: Work[] = [
     id: 8,
     category: "live",
     title: "Tournesol",
-    image: "/images/若人映画祭/yama.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/yama.png`,
     synopsis: "",
     genre: "SNS連動型連続ドラマ",
     className: "映画領域",
@@ -115,7 +115,7 @@ const WORKS: Work[] = [
     id: 10,
     category: "live",
     title: "Not Here",
-    image: "/images/若人映画祭/takagi.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/takagi.png`,
     synopsis: "",
     genre: "MV",
     className: "ゼミ展作品",
@@ -126,7 +126,7 @@ const WORKS: Work[] = [
     id: 11,
     category: "live",
     title: "現代型機密裁判",
-    image: "/images/若人映画祭/imai.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/imai.png`,
     synopsis: "",
     genre: "舞台作品",
     className: "ゼミ展作品",
@@ -137,7 +137,7 @@ const WORKS: Work[] = [
     id: 12,
     category: "live",
     title: "むぎわら",
-    image: "/images/若人映画祭/ban.png",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/ban.png`,
     synopsis: "",
     genre: "映画",
     className: "映像メディア演習(映画・ビデオ)",
@@ -587,7 +587,10 @@ export default function App() {
               </div>
             </dl>
             <div className="venue-photo">
-              <img src="/images/若人映画祭/line.jpg" alt="イベント会場の写真" />
+              <img
+                src={`${import.meta.env.BASE_URL}images/若人映画祭/line.jpg`}
+                alt="イベント会場の写真"
+              />
             </div>
           </Reveal>
           <Reveal className="map-panel">
