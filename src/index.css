@@ -2011,19 +2011,25 @@ footer nav a {
     font-size: 20px;
   }
 
-  .timeline {
-    padding: 30px 20px;
-  }
-
   .timeline-row {
-    grid-template-columns: 100px 28px minmax(0, 1fr);
-    gap: 8px;
+    grid-template-columns: 115px 24px minmax(0, 1fr);
+    gap: 5px;
     min-height: 77px;
   }
 
   .timeline-row time {
-    font-size: 15px;
+    font-size: 13px;
     white-space: nowrap;
+  }
+
+  .timeline-dot {
+    width: 24px;
+    height: 24px;
+  }
+
+  .timeline-row:not(:last-child) .timeline-dot::after {
+    top: 23px;
+    height: 65px;
   }
 
   .timeline-dot {
