@@ -29,7 +29,7 @@ const WORKS: Work[] = [
     image: `${import.meta.env.BASE_URL}images/若人映画祭/sano.png`,
     synopsis: "",
     genre: "実写＋アニメーション",
-    className: "ゼミ展",
+    className: "ゼミ展作品",
     duration: "2分3秒",
     accent: "#f85b22",
   },
@@ -71,7 +71,7 @@ const WORKS: Work[] = [
     id: 5,
     category: "animation",
     title: "crop",
-    image: `${import.meta.env.BASE_URL}images/若人映画祭/wada.png`,
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/kato.png`,
     synopsis: "",
     genre: "実写＋アニメーション",
     className: "インスタレーション領域「VMIC展」",
@@ -144,25 +144,39 @@ const WORKS: Work[] = [
     duration: "9分39秒",
     accent: "",
   },
+  {
+    id: 13,
+    category: "animation",
+    title: "8月の兵隊",
+    image: `${import.meta.env.BASE_URL}images/若人映画祭/takasu.png`,
+    synopsis: "",
+    genre: "アニメーション",
+    className: "映像メディア演習",
+    duration: "1分42秒",
+    accent: "",
+  },
 ];
 
 const PROGRAM = [
-  { time: "12:30", title: "開場", note: "受付開始・自由席" },
-  { time: "13:00", title: "オープニング", note: "ごあいさつ／本日の見どころ" },
+  { time: "13:00~13:05", title: "映画祭開始", note: "オープニング" },
   {
-    time: "13:15",
-    title: "実写映画セレクション",
-    note: "短編映画・ドキュメンタリー上映",
+    time: "13:10~13:25",
+    title: "作品上映85分 企画25分",
+    note: "アニメ①（4作品）8分 企画1",
   },
-  { time: "14:35", title: "休憩", note: "15 min." },
   {
-    time: "14:50",
-    title: "アニメーションセレクション",
-    note: "2D・3D・ストップモーション上映",
+    time: "13:25~13:55",
+    title: "実写①（3作品）26分",
+    note: "企画2",
   },
-  { time: "16:00", title: "学生監督トーク", note: "制作秘話とQ&A" },
-  { time: "17:15", title: "クロージング上映", note: "選抜作品＋エンディング" },
-  { time: "18:00", title: "終了予定", note: "ご来場ありがとうございました" },
+  { time: "13:55~14:10", title: "アニメ②（4作品）8分", note: "企画3" },
+  {
+    time: "14:10~14:35",
+    title: "実写②（3作品）23分",
+    note: "企画4",
+  },
+  { time: "14:35~14:55", title: "実写③（1作品）20分", note: "企画5" },
+  { time: "14:55~15:00", title: "エンディング5分", note: "片付け・搬出開始" },
 ];
 
 const NAV = ["ABOUT", "WORKS", "PROGRAM", "ACCESS", "CONTACT"];
@@ -455,7 +469,7 @@ export default function App() {
             <h3>
               つくった。
               <br />
-              だから、観てほしい。
+              <span className="about-heading-line">だから、観てほしい。</span>
             </h3>
             <p>
               本映像祭は、名古屋学芸大学メディア造形学部映像メディア学科の学生が、授業や課題を通して制作した映像作品を上映するイベントです。
@@ -466,7 +480,6 @@ export default function App() {
             <div className="about-tags">
               <span>映画</span>
               <span>アニメーション</span>
-              <span>ドキュメンタリー</span>
             </div>
           </Reveal>
         </div>
@@ -509,9 +522,7 @@ export default function App() {
             />
           ))}
         </div>
-        <p className="works-note">
-          ※ 掲載中の作品情報・画像は仮のものです。随時更新します。
-        </p>
+        <p className="works-note"></p>
       </section>
 
       <section className="program section" id="program">
@@ -648,14 +659,12 @@ export default function App() {
             <div>
               <p>ORGANIZED BY</p>
               <h3>名古屋学芸大学</h3>
-              <h4>メディア造形学部 映像メディア学科</h4>
+              <h4>メディア造形学部 担当:草野</h4>
             </div>
             <div className="contact-info">
-              <p>お問い合わせ先は現在準備中です。</p>
-              <a href="mailto:filmfestival@example.com">
-                filmfestival@example.com
-              </a>
-              <small>※ 上記アドレスは仮のものです</small>
+              <p></p>
+              <a href="mailto:filmfestival@example.com">kkusano@nuas.ac.jp</a>
+              <small></small>
             </div>
             <div className="socials">
               <a
