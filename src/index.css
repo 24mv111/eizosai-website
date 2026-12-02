@@ -2016,13 +2016,14 @@ footer nav a {
   }
 
   .timeline-row {
-    grid-template-columns: 53px 28px 1fr;
-    gap: 10px;
+    grid-template-columns: 100px 28px minmax(0, 1fr);
+    gap: 8px;
     min-height: 77px;
   }
 
   .timeline-row time {
-    font-size: 18px;
+    font-size: 15px;
+    white-space: nowrap;
   }
 
   .timeline-dot {
