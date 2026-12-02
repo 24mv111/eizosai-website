@@ -563,9 +563,6 @@ export default function App() {
           </div>
           <div className="film-edge" />
         </Reveal>
-        <p className="temporary-note">
-          上映時間・内容は現在調整中です。決まり次第このページでお知らせします。
-        </p>
       </section>
 
       <section className="access section" id="access">
